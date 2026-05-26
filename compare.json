@@ -1,0 +1,59 @@
+{
+  "processed_events": [
+    {
+      "eventId": "f7a5ebcd",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T05:56:20.799322"
+    },
+    {
+      "eventId": "b155b959",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T05:56:20.801476"
+    },
+    {
+      "eventId": "e0caabe8",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T05:56:20.803094"
+    },
+    {
+      "eventId": "b4e5a0c4",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T05:56:20.805162"
+    },
+    {
+      "eventId": "c05137fd",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T06:05:04.294791"
+    },
+    {
+      "eventId": "dc0b35e8",
+      "eventType": "PAYMENT_DEBIT",
+      "processedAt": "2026-05-26T06:05:44.740831"
+    }
+  ],
+  "naive_accounts": [
+    {
+      "customer": "Devalere",
+      "balance": 450,
+      "debitCount": 7
+    },
+    {
+      "customer": "Alice",
+      "balance": 0,
+      "debitCount": 5
+    }
+  ],
+  "explication": "Le compte naive est debite a chaque message (meme doublon). Le compte safe ignore les doublons grace a processed_events.",
+  "safe_accounts": [
+    {
+      "customer": "Devalere",
+      "balance": 650,
+      "debitCount": 5
+    },
+    {
+      "customer": "Alice",
+      "balance": 800,
+      "debitCount": 1
+    }
+  ]
+}
